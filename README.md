@@ -1,0 +1,2 @@
+# Pickit-5-Microcontroller-Smart-Environmental-System
+PICKIT-5 dual system activation via a light sensor/push-button switch, user interaction through remote control for setting clock values and temperature. The fan supports manual/automatic modes, adjusting speed using temperature-based duty cycle. RGB LEDs provided visual feedback for fan speed, RPM levels, and timer modes to enable fan operation.
